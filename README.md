@@ -1,5 +1,5 @@
 
-# Amazon Business Review Engine: Automated Amazon WBR, SQP & Profitability Analytics Template (Excel & Browser)
+# amazon-wbr-sqp-analytics-template: Automated Amazon WBR, SQP & Profitability Analytics Template (Excel & Browser)
 
 <img width="2357" height="1228" alt="image" src="https://github.com/user-attachments/assets/2ed924df-0f35-4981-bd63-adeaf6b87875" />
 
