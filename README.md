@@ -28,7 +28,7 @@ No `$200/month` bloated SaaS subscriptions. No wasting Sunday night repairing br
 
 - 📥 **Ready to Use Every Monday (Recommended):** [**See Full Walkthrough, Screenshots & Get the Reusable Excel Workbook (.xlsx)**](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics)
   *Your permanent, offline weekly operating system—save your SKU mappings once, automate WoW/MoM/YoY comparisons, build a private profit archive, and receive ongoing updates as Amazon adjusts its exports.*
-- 🌐 **Try the Logic Free First (2-Minute Sandbox):** [**Launch the Free Interactive Browser Demo (No Signup Required)**](https://hyvoid.github.io/amazon-wbr-sqp-analytics-template/)
+- 🌐 **Try the Logic Free First (2-Minute Sandbox):** [**Launch the Free Interactive Browser Demo (No Signup Required)**](https://hyvoid.github.io/Amazon-Business-Review/)
   *Want to verify how the diagnostic engine thinks before downloading anything? Test a single-period snapshot right in your browser.*
   
 ---
