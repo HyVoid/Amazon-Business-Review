@@ -30,9 +30,7 @@ No `$200/month` bloated SaaS subscriptions. No wasting Sunday night repairing br
   *Your permanent, offline weekly operating system—save your SKU mappings once, automate WoW/MoM/YoY comparisons, build a private profit archive, and receive ongoing updates as Amazon adjusts its exports.*
 - 🌐 **Try the Logic Free First (2-Minute Sandbox):** [**Launch the Free Interactive Browser Demo (No Signup Required)**](https://hyvoid.github.io/amazon-wbr-sqp-analytics-template/)
   *Want to verify how the diagnostic engine thinks before downloading anything? Test a single-period snapshot right in your browser.*
-- 👀 **Inspect the Workbook Layout:** [**Preview Worksheet Structure on Google Sheets (Read-Only)**](https://docs.google.com/spreadsheets/d/1JBjON0BRtQSRwhNqbt_6gcpU1DO2YVQI/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
-  *Note: Google Sheets is only for viewing the tab layout and does not support all modern Excel automation formulas (`LET`, `LAMBDA`, `MAP`). The downloadable `.xlsx` workbook runs cleanly in Microsoft Excel.*
-
+  
 ---
 
 ## It's Not Your Fault: Why Amazon Sellers Struggle to Diagnose Profit Drops
