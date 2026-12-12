@@ -1,402 +1,305 @@
+# Amazon WBR, SQP & Profitability Analytics Excel Template (Weekly Business Review & Profit Diagnostics)
 
-# amazon-wbr-sqp-analytics-template: Automated Amazon WBR, SQP & Profitability Analytics Template (Excel & Browser)
+<img width="2357" height="1228" alt="Amazon WBR, SQP & Profitability Analytics Dashboard" src="https://github.com/user-attachments/assets/2ed924df-0f35-4981-bd63-adeaf6b87875" />
 
-<img width="2357" height="1228" alt="image" src="https://github.com/user-attachments/assets/2ed924df-0f35-4981-bd63-adeaf6b87875" />
+An **Amazon Weekly Business Review (WBR), Search Query Performance (SQP), and Profitability Analytics Excel Template (`.xlsx`)** built for solo Amazon FBA sellers, small brand owners, freelance PPC specialists, and lean e-commerce operators. It connects three standard operational exports—**Amazon Seller Central Business Reports**, **Amazon Search Query Performance (SQP)**, and **Sellerboard Profit & Loss (P&L)**—inside one structured offline workbook to diagnose weekly sales and profit swings, rank Parent ASIN and Child SKU variance drivers, and compare Brand vs. Market CTR/CVR funnel metrics across WoW, MoM, and YoY periods.
 
-![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-success)
-![Tool](https://img.shields.io/badge/Tool-Decision%20Support-orange)
-![Amazon](https://img.shields.io/badge/Designed%20For-Amazon%20Sellers-FF9900)
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/Amazon-Business-Review/) — Explore a representative single-period Amazon diagnostic workflow in your browser to see how traffic, keyword funnel, and profit signals connect. This browser trial demonstrates the problem-solving process; it does not include the full nine-worksheet Excel architecture, permanent SKU-to-Parent ASIN mapping, or multi-period local WBR/MBR archiving.
 
----
-
-## Why Did Your Amazon Sales or Profit Drop This Week? Stop Guessing—Get a Clear Root-Cause Answer in Under 3 Minutes
-
-**Amazon Business Review Engine** is a ready-to-use **Amazon Weekly Business Review (WBR), Search Query Performance (SQP), and Profitability Analytics template**—available as a **permanent offline Microsoft Excel workbook (`.xlsx`)** and a **free interactive Browser sandbox** to test the logic first.
-
-Built specifically for **solo Amazon FBA sellers, small brand owners, and lean e-commerce operators**, it packages enterprise-grade multi-source analytics into a simple, plug-and-play spreadsheet. It connects the three reports you already export—**Amazon Seller Central Business Reports**, **Amazon Search Query Performance (SQP)**, and **Sellerboard Profit & Loss (P&L)**—into one clear weekly decision cockpit.
-
-No `$200/month` bloated SaaS subscriptions. No wasting Sunday night repairing broken `VLOOKUP`/`XLOOKUP` formulas. No data-analyst degree required.
-
-> **You shouldn't need a full-time BI analyst or expensive agency software just to understand your own Amazon store.**
->
-> **Paste your 3 raw CSV exports as-is, update once, and see in under 3 minutes *why* your profit moved this week, *which* 2–3 SKUs or keywords caused it, and *what* to fix first—so you run Monday with clarity and confidence.**
+**Use the Excel workbench:** [Get the Amazon WBR, SQP & Profitability Analytics Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics) — Run recurring weekly and monthly reviews locally on your own CSV exports, keep COGS and P&L data offline, and maintain a reusable historical performance archive.
 
 ---
 
-### Start in Seconds: Get the Full Reusable Excel System or Test the Logic Free
+## Browser Demo vs. Excel Workbook at a Glance
 
-- 📥 **Ready to Use Every Monday (Recommended):** [**See Full Walkthrough, Screenshots & Get the Reusable Excel Workbook (.xlsx)**](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics)
-  *Your permanent, offline weekly operating system—save your SKU mappings once, automate WoW/MoM/YoY comparisons, build a private profit archive, and receive ongoing updates as Amazon adjusts its exports.*
-- 🌐 **Try the Logic Free First (2-Minute Sandbox):** [**Launch the Free Interactive Browser Demo (No Signup Required)**](https://hyvoid.github.io/Amazon-Business-Review/)
-  *Want to verify how the diagnostic engine thinks before downloading anything? Test a single-period snapshot right in your browser.*
-  
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience designed to demonstrate the diagnostic logic on a single-period snapshot before you adopt the spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete offline operational tool structured across nine worksheets (`Config_Param`, three `Raw_` intake sheets, two standardized `Fact_` layers, two `Anly_` engines, and `Dash_Executive`).
+
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+| :--- | :--- | :--- |
+| **Best For** | Testing how the multi-source diagnostic logic evaluates a single snapshot | Running recurring Weekly (WBR) and Monthly (MBR) reviews on real store exports |
+| **Access & Format** | Free browser walkthrough (no installation or signup required) | Local Microsoft Excel `.xlsx` workbook (available via [Theseus Workshop](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics)) |
+| **Privacy / Offline Use** | Runs in a web browser; use anonymized or synthetic test figures only | Runs fully offline on your local computer or private OneDrive; COGS and P&L stay in your own files |
+| **Permanent SKU-to-Parent ASIN Mapping** | Session-based only | Saved permanently in `Config_Param` alongside optional categories, marketplaces, and FX settings |
+| **Multi-Period Archive (WoW / MoM / YoY)** | Single-period preview | Permanent local archive supporting automated Week-over-Week, Month-over-Month, and Year-over-Year comparisons |
+| **Three-Source Canonical Data Model** | Simplified web logic | Full `Raw_` -> `Fact_Sales` / `Fact_SQP` alignment across Seller Central, Sellerboard, and SQP CSV exports |
+| **Parent ASIN & Child SKU Variance Ranking** | Representative output | Automated `Anly_SKU_Performance` ranking top gainers and top bleeders by profit variance ($\Delta\$$) |
+| **SQP Keyword Funnel Diagnostics** | Representative preview | Dedicated `Anly_Keyword_Performance` comparing Brand vs. Market CTR, CVR, and Purchase Share shifts |
+| **Formula Transparency & Auditability** | Fixed web interface | Inspectable native modern Excel formulas (`LET`, `XLOOKUP`, `FILTER`, `MAP`, `LAMBDA`, `HSTACK`, `SORTBY`) |
+
+*Note: Current pricing, licensing, and delivery details for the Excel workbook are listed on the [official product page](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics).*
+
 ---
 
-## It's Not Your Fault: Why Amazon Sellers Struggle to Diagnose Profit Drops
+## What It Helps You Track
 
-When weekly sales dip by 10% or net profit suddenly tightens, almost every solo seller and small team ends up doing the same thing: open Seller Central, check total revenue and ACoS, and adjust PPC bids on gut instinct.
+Amazon splits one cause-and-effect chain across three incompatible reports: Seller Central shows traffic and ordered revenue, Sellerboard shows COGS and net profit, and SQP shows search volume and keyword share. This workbook unifies all three exports so you can answer five recurring operational questions:
 
-**That happens not because sellers lack business sense—but because Amazon splits a single cause-and-effect chain across three completely incompatible reports.**
+| User Question / Seller Pain Point | What the Workbook Handles | Result or Decision Supported |
+| :--- | :--- | :--- |
+| **Why did weekly sales or net profit move this week?** | Aligns Seller Central traffic, Sellerboard P&L, and SQP demand onto one WoW/MoM/YoY calendar inside `Fact_Sales` and `Fact_SQP`. | Pinpoints whether a swing came from category demand, listing conversion, ad spend, or fee/refund changes before you touch PPC bids. |
+| **Which exact Parent ASINs and Child SKUs drove the profit change?** | Maps Child SKUs to Parent ASINs in `Config_Param` and ranks catalog movements by period-over-period profit variance ($\Delta\$$) in `Anly_SKU_Performance`. | Highlights the specific gainers and bleeders driving your weekly swing instead of sorting only by static profit totals. |
+| **Is our revenue growth actually profitable after all fees and total ads?** | Combines ordered sales with COGS, Amazon FBA/storage fees, refunds, and total ad spend to calculate **Net Profit**, **Contribution Margin**, **ACoS**, and **TACoS**. | Prevents scaling campaigns or promotions that grow top-line revenue while quietly eroding net margin. |
+| **Are we losing clicks on the search page or losing conversions on the listing?** | Compares **Brand CTR vs. Market CTR**, **Brand CVR vs. Market CVR**, and **Purchase Share** per search term in `Anly_Keyword_Performance`. | Distinguishes main-image/price issues (low CTR) from review/detail-page/stockout issues (low CVR) and surfaces early keyword share losses. |
+| **How do we keep weekly CSV imports repeatable without fixing broken formulas?** | Separates unmodified `Raw_` paste tabs from the `Fact_` schema layer with built-in blank-row, duplicate `Date + SKU`, and `"Unmapped"` SKU safeguards. | Lets operators paste raw exports as-is and refresh `Dash_Executive` cleanly across review cycles. |
 
-Every dollar of weekly Amazon profit flows through **4 connected stages**:
+---
 
-1. **Market Demand:** Are shoppers still searching for your category? *(Search Volume)*
-2. **Listing & Offer Competitiveness:** Are shoppers clicking your listing and buying from *you* instead of competitors? *(Click-Through Rate, Conversion Rate, Buy Box %, Purchase Share)*
-3. **Catalog Concentration:** Which exact Parent ASINs and Child SKUs actually drove this week's swing? *(Period-over-Period Variance $\Delta\$$)*
-4. **True Bottom-Line Economics:** After COGS, FBA fees, storage, refunds, and total ad spend (TACoS), did those orders actually leave net cash in your pocket? *(Contribution Margin & Net Profit)*
+## Quick Start Workflow
 
-Mathematically, top-line revenue behaves as one unbroken chain:
+The workbook follows a straightforward routine: **configure once, paste raw exports as-is, and refresh**.
+
+### Step 1: One-Time Configuration (`Config_Param`)
+
+1. Select your review cadence: **Weekly (WBR)** or **Monthly (MBR)**.
+2. Choose your **Current Period** and **Comparison Period** (Week-over-Week, Month-over-Month, or Year-over-Year).
+3. Enter your **Child SKU-to-Parent ASIN mapping** (along with optional product categories, marketplaces, or FX rates).
+
+### Step 2: Paste Your 3 Raw CSV Exports (`Raw_Seller_Central`, `Raw_Sellerboard`, `Raw_SQP`)
+
+Export standard row-level CSV reports from the tools you already use and paste them directly into their matching `Raw_` tabs without renaming columns:
+
+1. **Amazon Seller Central** (`Detail Page Sales and Traffic by Child Item` CSV — `Date + SKU` granularity)
+2. **Amazon Brand Analytics — Search Query Performance (SQP)** (ASIN or Brand Search Query CSV — `Reporting Period + Search Query` granularity)
+3. **Sellerboard Profit & Loss (P&L)** (Product / SKU Profitability CSV — `Date + SKU` granularity)
+
+**Export hygiene rules for automated WoW / MoM / YoY matching:**
+- **Keep original headers intact:** Do not rename columns, remove header rows, or manually reformat numeric columns.
+- **Export row-level time granularity:** Avoid collapsed single-total monthly exports so the engine can align weekly, monthly, and year-over-year periods accurately.
+- **Built-in edge-case safeguards:** Blank rows are ignored automatically, duplicate `Date + SKU` entries are aggregated, and newly launched SKUs missing from `Config_Param` are flagged as `"Unmapped"` instead of breaking formulas.
+
+### Step 3: Refresh and Review Prioritized Actions (`Dash_Executive`, `Anly_SKU_Performance`, `Anly_Keyword_Performance`)
+
+Run **`Data -> Refresh All`** in Excel and review your diagnostic outputs:
+- **Executive KPI Scorecard:** Gross Sales, Units, Net Profit, Contribution/Net Margin %, PPC Spend, ACoS, TACoS, and period-over-period comparisons.
+- **SKU Variance Ranking:** Parent ASIN and Child SKU Top Gainers and Top Bleeders ordered by $\Delta\$$.
+- **SQP Keyword Diagnostics:** Search Volume, Impression Share, Click Share, Cart Add Share, Purchase Share shifts, and Brand vs. Market CTR/CVR gaps.
+
+> **Browser Demo vs. Full Excel Scope:** You can test a simplified single-period version of this diagnostic flow in the [Interactive Browser Trial Experience](https://hyvoid.github.io/Amazon-Business-Review/). Permanent SKU-to-ASIN mapping, raw three-source CSV ingestion, full `Fact_` and `Anly_` tables, and multi-period local archiving require the [Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics).
+
+---
+
+## The Business Logic & Methodology
+
+### The Industry Logic Behind Amazon Profit Diagnostics (and 4 Costly Blind Spots)
+
+> **Core Principle:** Every dollar of weekly Amazon profit moves through one connected chain—**Market Demand -> Listing Competitiveness -> Catalog Concentration -> True Bottom-Line Economics**. Diagnosing a profit swing from any single report treats symptoms instead of root causes.
+
+At the top-line level, revenue follows one multiplicative funnel:
 
 $$
 \text{Revenue} = \text{Market Search Volume} \times \text{Impression Share} \times \text{Click-Through Rate (CTR)} \times \text{Conversion Rate (CVR)} \times \text{Average Selling Price (ASP)}
 $$
 
-And **True Net Profit** sits one layer deeper—after product cost, Amazon fees, refunds, and total advertising spend.
+True **Net Profit** sits one layer deeper—after COGS, FBA and storage fees, refunds, promotions, and total advertising spend (**TACoS**). Because Seller Central, Sellerboard, and SQP each expose only one slice of this chain, reviewing them separately leads to four recurring blind spots:
 
-**Here is the catch:** no single report gives you the whole chain:
+#### 1. Raising PPC Bids During a Market-Wide Demand Dip
+- **What happens in practice:** Weekly revenue drops by $10\%$, so the operator increases PPC bids or daily budgets to recover lost sales volume.
+- **Why the common approach fails:** Revenue declines stem from distinct causes—category seasonality, a lost Buy Box, a new negative review, or an out-of-stock variation. If SQP Search Volume fell while **Brand CTR**, **Brand CVR**, and **Purchase Share** held steady, the category slowed down rather than your ads failing.
+- **The consequence:** Pushing bids higher during a market dip inflates ACoS and burns margin without creating additional shopper demand.
+- **How this workbook addresses it:** `Anly_Keyword_Performance` aligns SQP Search Volume, Brand vs. Market CTR/CVR, and Purchase Share side by side so you can separate external demand dips from internal listing issues.
 
-- **Seller Central Business Reports** show sessions, Buy Box %, and ordered revenue by `Date + SKU`—but *not* your real net profit or keyword market share.
-- **Sellerboard P&L** shows COGS, Amazon fees, refunds, contribution margin, and true net profit by `Date + SKU`—but *not* whether market demand shrank or competitors stole your clicks.
-- **Search Query Performance (SQP)** shows search demand, CTR/CVR benchmarks, and Purchase Share by `Reporting Period + Search Query`—but *not* how many dollars of real profit each SKU gained or lost.
+#### 2. Celebrating Top-Line Growth and Healthy ACoS While True Profit Shrinks
+- **What happens in practice:** Storefront sales rise $15\%$ and Campaign Manager ACoS looks stable, so the week is treated as a win.
+- **Why the common approach fails:** ACoS only reflects ad-attributed sales; it conceals organic rank erosion, higher FBA or storage charges, coupon redemptions, and refund spikes. **TACoS** ($\text{Total Ad Spend} \div \text{Total Sales}$) can climb while net profit contracts.
+- **The consequence:** Sellers scale promotions or campaigns that appear strong inside Seller Central while losing money on incremental units.
+- **How this workbook addresses it:** `Fact_Sales` merges Seller Central traffic with Sellerboard P&L so every review evaluates **Net Profit**, **Contribution Margin**, **ACoS**, and **TACoS** together.
 
-When you inspect these three reports one by one, it is almost impossible to avoid **four classic blind spots**.
+#### 3. Fixing the Lowest-Profit SKU Instead of the Largest Variance Leak ($\Delta\$$)
+- **What happens in practice:** An operator sorts the catalog from lowest to highest weekly profit, sees SKU B earned $\$65$ while SKU A earned $\$340$, and spends time troubleshooting SKU B.
+- **Why the common approach fails:** In typical multi-SKU catalogs, weekly profit swings concentrate heavily in a small share of hero items. Static totals hide direction of change—in that illustrative case, **SKU A** may have dropped by $-\$680$ week-over-week (actively bleeding margin), while **SKU B** actually improved by $+\$45$.
+- **The consequence:** Attention gets spent on low-impact SKUs while a hero Parent ASIN continues leaking cash.
+- **How this workbook addresses it:** `Anly_SKU_Performance` rolls Child SKUs into Parent ASINs automatically and ranks the catalog by **period-over-period profit variance ($\Delta\$$)** so the biggest movers surface first.
 
----
+#### 4. Bidding on High-Volume Keywords Without Checking Funnel Competitiveness
+- **What happens in practice:** A seller spots a high-volume search term and bids aggressively to capture traffic.
+- **Why the common approach fails:** Search volume measures audience size, not whether your listing wins the click and converts against competing offers. Funnel erosion (**Impression Share** $\rightarrow$ **Click Share** $\rightarrow$ **Cart Add Share** $\rightarrow$ **Purchase Share**) shows up in SQP well before organic rank visibly collapses.
+- **The consequence:** Paying for clicks where main image, price, or reviews trail category benchmarks wastes ad spend and weakens conversion history.
+- **How this workbook addresses it:** `Anly_Keyword_Performance` compares **Brand CTR vs. Market CTR** and **Brand CVR vs. Market CVR** on each query to point directly to the required fix:
 
-## 4 Costly Blind Spots (And How Seasoned Operators Diagnose Them Instead)
-
-### Blind Spot 1: "Sales Dropped 10%, So My Ads Must Be Failing—I'll Raise PPC Bids"
-
-- **The Common Reaction:** Revenue dipped this week, so you push ad bids or budgets higher to "buy back" lost volume.
-- **The Industry Reality:** Revenue drops come from completely different root causes—a seasonal slowdown, a lost Buy Box, a fresh negative review, or an out-of-stock variation. If category search volume fell 12% while your **Brand CTR**, **Brand CVR**, and **Purchase Share** held steady, your ads did *not* fail—the entire market simply slowed down.
-- **The Hidden Cost:** Raising bids during a market dip spikes ACoS and burns real profit without creating new shoppers.
-- **How This Engine Clarifies It:** It lines up **SQP Search Volume**, **Brand vs. Market CTR/CVR**, and **Purchase Share** side by side so you immediately know whether to protect cash margin or fix your listing.
-
-### Blind Spot 2: "Sales Grew 15% and ACoS Looks Fine—We Had a Great Week!"
-
-- **The Common Reaction:** Top-line sales rose and Campaign Manager ACoS looks healthy, so you assume profit grew too.
-- **The Industry Reality:** ACoS only measures ad-attributed sales—it hides organic rank slippage, rising FBA/storage fees, coupon redemptions, and refund spikes. Many sellers celebrate a "growth week" while **TACoS (Total Ad Spend $\div$ Total Sales)** creeps upward and actual net profit shrinks.
-- **The Hidden Cost:** You scale a campaign or promotion that looks great inside Seller Central while quietly losing money on incremental units.
-- **How This Engine Clarifies It:** It merges Seller Central traffic with Sellerboard true P&L so you judge every week by **Net Profit**, **Contribution Margin**, **ACoS**, and **TACoS** together—real cash, not vanity revenue.
-
-### Blind Spot 3: "This SKU Made the Lowest Profit This Week, So I Should Fix It First"
-
-- **The Common Reaction:** You sort your catalog from lowest to highest profit, see SKU B only made `$65` while SKU A made `$340`, and spend your afternoon trying to rescue SKU B.
-- **The Industry Reality:** In almost every Amazon catalog, **80% of your weekly profit swing comes from fewer than 20% of your SKUs**. Static totals hide the real leak—you have to look at **period-over-period variance ($\Delta\$$)**:
-  - **SKU A (Hero Product):** Current Profit `$340`, but **Profit Change = `-$680`** *(a top earner is actively bleeding!)*
-  - **SKU B (Small SKU):** Current Profit `$65`, **Profit Change = `+$45`** *(actually improving!)*
-- **The Hidden Cost:** You lose hours tweaking minor items while one hero Parent ASIN silently drains hundreds or thousands in margin.
-- **How This Engine Clarifies It:** It rolls Child SKUs up into Parent ASINs automatically and ranks your entire catalog by **Variance Contribution ($\Delta\$$)**, spotlighting the exact 2–3 SKUs driving your week's gain or loss.
-
-### Blind Spot 4: "High Search Volume Keywords = Best Place to Push Ad Spend"
-
-- **The Common Reaction:** You spot a keyword with `180,000` monthly searches and bid aggressively to grab that traffic.
-- **The Industry Reality:** Search volume only tells you how big the crowd is—not whether your listing can win the click and close the order. Long before your Page 1 organic rank drops, the early warning appears inside Amazon's funnel (**Impression Share** $\rightarrow$ **Click Share** $\rightarrow$ **Cart Add Share** $\rightarrow$ **Purchase Share**).
-- **The Hidden Cost:** Paying for clicks on a search term where your main image, price, or rating trails the category wastes ad budget and signals Amazon's algorithm to rank you *lower*.
-- **How This Engine Clarifies It:** It compares your **Brand CTR vs. Market CTR** and **Brand CVR vs. Market CVR** on every query and gives you a plain-English diagnosis:
-
-| Your Brand CTR vs. Market | Your Brand CVR vs. Market | What Is Actually Happening | What to Do Next |
+| Brand CTR vs. Market | Brand CVR vs. Market | Operational Diagnosis | Recommended Next Action |
 | :--- | :--- | :--- | :--- |
-| **Low CTR** | **High CVR** | Shoppers who click love your listing, but too few click from search results. | **Fix Main Image, Title, Price, or Coupon Badge** before raising bids. |
-| **High CTR** | **Low CVR** | Your main image wins clicks, but your detail page fails to close the sale. | **Check Reviews, A+ Content, Pricing, or Stockouts** before spending more on PPC. |
-| **Low CTR** | **Low CVR** | Your offer is currently uncompetitive on this search term. | **Trim Wasted Ad Spend** until listing fundamentals improve. |
-| **High CTR** | **High CVR** | Strong listing-market fit with a proven conversion edge. | **Scale Visibility & Defend Purchase Share** with confidence. |
+| **Low CTR** | **High CVR** | Shoppers who click convert well, but too few click from search results. | Review main image, title, price, or coupon badge before raising bids. |
+| **High CTR** | **Low CVR** | Search appearance wins clicks, but the product detail page under-converts. | Audit reviews, A+ content, offer pricing, Buy Box, or variation stockouts before scaling PPC. |
+| **Low CTR** | **Low CVR** | Current offer is uncompetitive on this search query. | Trim inefficient ad spend until listing fundamentals improve. |
+| **High CTR** | **High CVR** | Strong listing-market fit with a conversion edge. | Protect Purchase Share and scale visibility thoughtfully. |
 
 ---
 
-## Why Understanding the Logic Isn't Enough: Two Traps That Break DIY Spreadsheets
+### Why Understanding Amazon Diagnostics Is Easy — But Applying It Yourself Breaks Down
 
-Here is the honest reality most small sellers discover the hard way: **understanding the principles above takes 5 minutes—actually executing them accurately every Monday is where homemade spreadsheets quietly break.**
+Understanding the revenue chain takes minutes, yet maintaining a reliable weekly diagnostic sheet manually breaks down for two structural reasons: **one identical symptom can require opposite actions depending on five simultaneous variables**, and **your three raw Amazon CSV exports do not share column names, date formats, or primary keys**.
 
-### Trap 1: One Identical Symptom Requires 5 Completely Different Actions
+*Illustrative cross-factor check — why a single $-15\%$ weekly profit drop calls for five different actions:*
 
-"Diagnosing weekly Amazon performance" sounds like a single decision, yet getting it right requires **cross-checking 5 moving variables at the exact same time**. Look at how the exact same profit drop calls for opposite actions depending on the cross-factor picture:
-
-| Same Symptom: "Weekly Profit Dropped 15%" | Search Volume | Brand CTR | Brand CVR | TACoS | What Actually Happened | Right Action |
+| Same Symptom: Weekly Profit Dropped $15\%$ | Search Volume | Brand CTR | Brand CVR | TACoS | Likely Root Cause | Appropriate Operational Focus |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
-| **Scenario A** | Down | Flat | Flat | Flat | Category-wide seasonal dip | Hold bids steady; protect cash margin |
-| **Scenario B** | Flat | **Down** | Flat | Up | Competitor undercut price or upgraded main image | Fix main image, coupon, or offer price |
-| **Scenario C** | Flat | Flat | **Down** | Up | New bad review, Buy Box loss, or top size out of stock | Fix listing/stock immediately; pause wasted PPC |
-| **Scenario D** | Flat | Flat | Flat | **Up** | Ad bids drifted or wasted spend on weak terms | Trim bleeding PPC campaigns; keep listing untouched |
-| **Scenario E** | Up | Up | Up | Flat | Fees, refunds, or COGS spiked on 1 hero Child SKU | Audit Sellerboard fee/return spike on that exact SKU |
+| **Scenario A** | Down | Flat | Flat | Flat | Category-wide demand dip | Hold bids steady; protect cash margin |
+| **Scenario B** | Flat | **Down** | Flat | Up | Competitor price cut or stronger main image | Revisit main image, coupon, or offer price |
+| **Scenario C** | Flat | Flat | **Down** | Up | New negative review, Buy Box loss, or core variation stockout | Fix listing/stock immediately; curb wasted PPC |
+| **Scenario D** | Flat | Flat | Flat | **Up** | Bid drift or inefficient search-term spend | Trim bleeding PPC campaigns; keep listing unchanged |
+| **Scenario E** | Up | Up | Up | Flat | Fee, refund, or COGS spike on a specific Child SKU | Audit Sellerboard fee/return lines on that exact SKU |
 
-### Trap 2: Your 3 Amazon Exports Don't Speak the Same Language
+When operators try to track these moving parts inside ad-hoc spreadsheets, six interacting technical hurdles repeatedly break the workflow:
 
-The real engineering hurdle isn't writing a `SUM` formula—it's that **Seller Central, SQP, and Sellerboard use completely different column names, date headers, and primary keys**.
-
-To automate reliable **Week-over-Week (WoW), Month-over-Month (MoM), and Year-over-Year (YoY)** comparisons across SKUs, Parent ASINs, and Keywords, you need a **Unified Data Model (Canonical Schema)** acting as a built-in universal translator underneath your dashboard:
-
-| Unified Engine Concept | Amazon Seller Central | Amazon SQP Export | Sellerboard P&L Export | Why Alignment Matters |
-| :--- | :--- | :--- | :--- | :--- |
-| **Time Axis** | `Date` | `Reporting Period` | `Date` | Locks every report onto one clean WoW / MoM / YoY calendar |
-| **Primary Key** | `Date + SKU` (`Parent ASIN`) | `Reporting Period + Search Query` | `Date + SKU` (`Parent ASIN`) | Lets the engine match last year's SKU or keyword to this week automatically |
-| **Revenue** | `Ordered Revenue` | — | `Sales` | Reconciles storefront sales against true accounting payouts |
-| **Ad Investment** | `PPC Spend` *(if included)* | `Spend` | `Ad Spend` | Eliminates double-counting and exposes true TACoS |
-| **True Economics** | — | — | `Profit`, `Contribution Margin`, `COGS`, `Fees`, `Refund` | Ties traffic and clicks directly to bottom-line cash |
-| **Funnel Diagnostics** | `Sessions`, `Buy Box %` | `Search Volume`, `Brand/Market CTR & CVR`, `Purchase Share` | — | Separates market demand dips from listing conversion leaks |
-
-Most busy sellers don't have two weekends to design a 3-layer data model—and even if they stitch together manual `XLOOKUP`s and Pivot Tables, one new SKU launch, one blank row, or one shifted CSV column breaks everything.
-
-**We engineered that entire "universal translator" once—using the same structured architecture enterprise analysts build—and packaged it into an affordable, ready-to-use Excel workbook.** For less than the cost of one afternoon of wasted PPC clicks, you skip months of spreadsheet trial-and-error and get reliable answers today.
-
----
-
-## A Real Monday Morning Example: From Overwhelmed to Fully in Control
-
-Picture a growing 18-SKU home & kitchen seller reviewing week **2026-W27**.
-
-- **Before (Manual Tabs & Gut Instinct):** Numbers bounce around. The owner spends 2 to 3 hours downloading CSVs, fixing mismatched date headers, re-dragging `XLOOKUP` formulas, and flipping between Seller Central and Sellerboard—still unsure whether to cut ad spend, adjust price, or tweak a listing.
-- **After (Amazon Business Review Engine):** The owner pastes the 3 raw CSV exports without touching a single header, clicks Refresh, and gets a clear, trustworthy action plan in under 3 minutes:
-
-| Core Weekly KPI | Prior Week (W26) | Current Week (W27) | Change |
-| :--- | :--- | :--- | :--- |
-| **Revenue** | `$16,200` | `$18,450` | `+13.9%` |
-| **Net Profit** | `$3,180` | `$3,820` | `+20.1%` |
-| **PPC Spend** | `$3,290` | `$3,120` | `-5.2%` |
-| **ACoS** | `20.31%` | `16.91%` | **Improved** |
-
-**Instant Root-Cause Verdict (Zero Manual Digging):**
-
-- **SKU Attribution:** One hero Parent ASIN drove **52% of total profit growth** (`+$335`), while two sluggish Child SKUs quietly leaked `-$210` in excess ad spend and storage fees.
-- **Early Keyword Warning:** Even though storewide sales rose, **two core keywords quietly lost Purchase Share**—Brand CTR stayed strong, but Brand CVR dipped after a competitor launched a lower-priced bundle.
-- **Clear Action Plan:** Keep catalog-wide PPC pacing steady, pause wasted spend on the two bleeding Child SKUs, and strengthen offer/listing conversion on those two exact keywords today.
-
-That is the real payoff: **finishing your Monday business review in 3 minutes feeling sharp, calm, and completely in control of your store.**
-
----
-
-## How It Works: Plug-and-Play in 3 Simple Steps
-
-The workbook follows one zero-maintenance rule: **Configure once. Paste raw exports as-is. Refresh.**
-
-No renaming CSV columns. No editing formulas. No rebuilding Pivot Tables or charts from scratch.
-
-### Step 1: One-Time Setup (`Config_Param`)
-
-1. Choose your review cadence: **Weekly (WBR)** or **Monthly (MBR)**.
-2. Select your **Current Period** and **Comparison Period** (Week-over-Week, Month-over-Month, or Year-over-Year).
-3. Paste your **Child SKU-to-Parent ASIN mapping** (plus optional product categories, marketplaces, or FX rates).
-
-*In the downloadable Excel workbook, this setup saves permanently—you never have to enter it again.*
-
-### Step 2: Paste Your 3 Raw CSV Exports (Zero Manual Cleanup)
-
-Export your standard CSV files directly from the tools you already use and paste them straight into their matching `Raw_` tabs:
-
-1. **Amazon Seller Central** (`Detail Page Sales and Traffic by Child Item` CSV)
-2. **Amazon Brand Analytics — Search Query Performance (SQP)** (ASIN or Brand Search Query CSV)
-3. **Sellerboard Profit & Loss (P&L)** (Product / SKU Profitability CSV)
-
-> **30-Second Export Checklist (Why WoW / MoM / YoY Works Automatically):**
-> - **Keep original headers intact**—do not rename columns, delete headers, or reformat numbers.
-> - **Export row-level time granularity** (`Date + SKU` for Seller Central & Sellerboard; `Reporting Period + Search Query` for SQP)—avoid collapsed whole-month totals so the engine can automatically match exact weekly, monthly, and year-over-year periods.
-> - **Relax about messy rows**—built-in validation ignores blank rows, aggregates duplicate `Date + SKU` entries, and cleanly flags newly launched SKUs instead of throwing errors.
-
-### Step 3: Refresh and Act on Clear Priorities
-
-Click **`Data -> Refresh All`** in Microsoft Excel (or click Calculate in the free Browser demo) and immediately inspect:
-
-- **Owner-Ready Weekly KPI Scorecard** (Gross Sales, Units, Net Profit, Contribution/Net Margin %, PPC Spend, ACoS, TACoS, WoW / MoM / YoY)
-- **Parent ASIN & Child SKU Variance Ranking** (Top Gainers & Top Bleeders ranked by $\Delta\$$)
-- **SQP Keyword Opportunity & Defense Matrix** (Search Volume, Impression Share, Click Share, Cart Add Share, Purchase Share shifts)
-- **Traffic vs. Conversion Diagnostics** & **Automated Multi-Period Trend Charts**
-
----
-
-## Why Choose a Reusable Excel Engine Over DIY Sheets or Expensive SaaS?
-
-Growing sellers usually feel stuck between two frustrating extremes: **losing hours every week babysitting fragile DIY spreadsheets**, or **paying `$150–$500/month` for heavy SaaS platforms** where you only ever use 10% of the menus.
-
-**Amazon Business Review Engine** gives you the practical sweet spot—expert-grade data architecture at an everyday small-business price:
-
-| What Matters to a Practical Seller | DIY Manual Spreadsheets | Heavy Monthly SaaS Platforms | This Reusable Excel Engine (`.xlsx`) |
-| :--- | :--- | :--- | :--- |
-| **Weekly Time Spent** | 2–4 hours of CSV cleanup & formula repairs | Fast once connected, but steep setup curve | **Under 3 minutes** (Paste raw CSVs -> Refresh) |
-| **Total Cost** | "Free" in cash, costly in wasted owner hours | `$150–$500+` every single month forever | **Small one-time purchase**—own it forever |
-| **Multi-Source Accuracy** | Breaks easily across different column names & keys | Black-box calculations you cannot audit | **Built-in Canonical Data Model** unifying all 3 reports |
-| **Beginner Friendliness** | Fragile whenever new SKUs or blank rows appear | Bloated enterprise menus & settings | **Guided plug-and-play workflow** ready out of the box |
-| **Data Privacy & Control** | Local, but scattered across dozens of messy copies | Requires uploading sensitive COGS & P&L to the cloud | **100% offline & private** on your PC or OneDrive |
-| **Historical Archive** | Date alignment breaks across WoW / MoM / YoY | Lose access to your history if you cancel | **Permanent local WBR/MBR archive** you own completely |
-
----
-
-### Free Browser Demo vs. Reusable Excel Workbook: Which One Do You Need?
-
-| Feature | Free Browser Sandbox | Reusable Excel Workbook (`.xlsx`) |
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **Best For** | Testing the diagnostic logic on a quick snapshot | Running your real weekly business review every Monday |
-| **Permanent SKU-to-Parent ASIN Mapping** | Re-entered per session | **Saved permanently once** |
-| **Multi-Week / WoW / MoM / YoY Archive** | Single snapshot | **Build a permanent offline historical archive** |
-| **Full Formula Transparency & Custom Notes** | Web interface only | **100% transparent Excel logic, fully offline** |
-| **Ongoing Maintenance & Export Updates** | Web demo | **Actively maintained flagship template + support** |
-
-👉 [**View Full Walkthrough, Tab Previews & Get the Reusable Excel Workbook (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics)
-
----
-
-## Who This Tool Is Built For (and Who It Is NOT For)
-
-### Built For:
-
-- **Solo & Growing Amazon FBA Sellers:** You wear every hat in your business, want sharp weekly answers in minutes without hiring an analyst, and love practical tools that let you spend a little to solve a big recurring headache.
-- **Small Brand Owners & Marketplace Operators:** You want trustworthy numbers—and your Sunday evenings back—without wrestling `SUMIFS`, mismatched dates, or Pivot Table errors.
-- **Freelance Amazon PPC Specialists & Boutique Agencies:** You want a fast, repeatable client audit and weekly reporting workbook that delivers agency-grade clarity across multiple accounts without per-seat SaaS costs.
-- **Excel-First Finance & Ops Teams:** You value transparent, auditable data models and offline file ownership over black-box cloud dashboards.
-
-### NOT Built For:
-
-- Large enterprises looking for live, real-time **Amazon SP-API streaming pipelines** into Snowflake or BigQuery.
-- Sellers looking for an automated PPC bid-adjustment bot or warehouse inventory ERP software.
-- Teams needing custom software engineering rather than a standardized, battle-tested Excel decision framework.
+| **Incompatible Export Schemas & Headers** | Seller Central (`Ordered Revenue`, `Date`), Sellerboard (`Sales`, `Ad Spend`), and SQP (`Reporting Period`, `Search Query`, `Spend`) use different labels and granularities, forcing manual column renaming every week. | Separates unmodified `Raw_` paste tabs from a unified canonical schema (`Fact_Sales`, `Fact_SQP`) that maps fields consistently. |
+| **Multi-Period Calendar Alignment (WoW / MoM / YoY)** | Comparing the current week to prior week, prior month, or prior year manually breaks whenever date strings vary or calendar weeks cross year boundaries. | Centralizes cadence and period selection in `Config_Param` using `LET`, `EDATE`, `WEEKNUM`, and `TEXT` to lock all three sources to one calendar. |
+| **Child SKU Roll-Up & New Unmapped SKUs** | Launching a new variation breaks manual `VLOOKUP` ranges or returns `#N/A` errors that cascade into summary totals. | Uses `Config_Param` SKU-to-Parent ASIN mapping with `XLOOKUP` and flags unmapped SKUs cleanly as `"Unmapped"` without crashing downstream views. |
+| **Duplicate `Date + SKU` Rows & Blank Exports** | Overlapping date exports double-count revenue or leave blank trailing rows that corrupt pivot ranges. | Uses `UNIQUE`, `FILTER`, and `SUMIFS` in the `Fact_` layer to ignore blank rows and aggregate duplicate `Date + SKU` entries cleanly. |
+| **Separating Traffic vs. Profit Attribution** | Viewing Seller Central revenue and Sellerboard P&L in separate tabs hides which exact SKUs drove net profit variance. | Joins traffic, ad spend, fees, refunds, and net profit in `Fact_Sales` and ranks Parent/Child variance contribution ($\Delta\$$) in `Anly_SKU_Performance`. |
+| **Connecting Keyword Funnel Shifts to Action** | Raw SQP exports contain dozens of share columns that are hard to interpret alongside weekly store performance. | Computes Brand vs. Market CTR/CVR gaps and Purchase Share deltas inside `Anly_Keyword_Performance` using dynamic array formulas. |
 
 ---
 
-## High-Impact Weekly & Seasonal Scenarios
+### Everyday DIY Spreadsheets & Heavy SaaS Tools vs. This Workbook
 
-Whether you manage a focused 5-SKU brand or a 500-SKU catalog, the engine adapts immediately to the moments that make or break annual profit:
+Growing sellers typically weigh homemade spreadsheets against subscription analytics platforms. Each option carries clear trade-offs:
 
-1. **Monday Morning WBR Routine:** Turn last week's Seller Central, Sellerboard, and SQP exports into a prioritized action list in under 3 minutes.
-2. **Post-Prime Day & Q4 BFCM Reality Checks:** Compare promo windows against baseline weeks to verify whether discounts actually grew net profit or simply diluted margin and inflated TACoS.
-3. **Catalog Pareto Audits:** Spot zombie Child SKUs quietly draining ad spend and storage fees vs. high-margin winners ready to scale.
-4. **Keyword Defense Early Warnings:** Catch competitors stealing Purchase Share on your highest-value search terms *before* your organic rankings slip off Page 1.
-
----
-
-## Quick Questions Sellers Usually Ask
-
-- **Do I need to be an Excel expert to use this?**
-  Not at all. We engineered the multi-source data model behind the scenes specifically so you don't have to. If you can export a CSV file, paste it into a sheet, and click Refresh, you can run the entire cockpit without writing or fixing a single formula.
-- **What if I paste blank rows, duplicate rows, or forget to map a newly launched SKU?**
-  The workbook includes built-in safeguards: blank rows are ignored automatically, duplicate `Date + SKU` entries are safely aggregated, and any newly launched SKU missing from your mapping table is clearly flagged as `"Unmapped"` instead of breaking your dashboard with `#N/A` or `#REF!` errors.
-- **Why does the export need daily or weekly dates instead of a single monthly summary?**
-  Because automated **WoW, MoM, and YoY** calculations require a continuous time axis (`Date` or `Reporting Period`) paired with stable primary keys (`SKU` or `Search Query`). Exporting standard row-level reports takes the same 10 seconds—and unlocks full historical comparisons automatically.
-- **Which version of Excel do I need?**
-  The `.xlsx` workbook uses modern Excel dynamic array formulas (`LET`, `XLOOKUP`, `FILTER`, `LAMBDA`, `MAP`), making it ideal for **Microsoft 365 (Windows or Mac)** and **Excel 2021+**.
-- **What if Amazon changes a CSV export format or I run into a bug?**
-  This is a flagship, actively maintained product in our store—not an abandoned one-off file. You can report any export format change or edge case right here on GitHub, and we continuously publish fixes and improvements so your Monday routine stays dependable long term.
+| Real-World Challenge | Common DIY Sheets / Subscription SaaS Platforms | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Weekly CSV Prep & Maintenance** | DIY sheets require repetitive header renaming, range extensions, and formula fixes; SaaS suites automate API pulls but add recurring monthly fees and rigid menus. | Keeps raw CSV paste tabs separate from calculation logic so you paste standard exports as-is and refresh locally without rebuilding tables. |
+| **Multi-Source Transparency** | DIY joins break easily across three exports; many cloud dashboards present black-box profit or share numbers you cannot audit. | Uses an open `Raw -> Fact -> Analysis -> Dashboard` Excel model with inspectable native formulas across all three data sources. |
+| **Data Ownership & Privacy** | Ad-hoc sheets scatter across unversioned files; SaaS tools require uploading sensitive COGS, supplier costs, and P&L data to third-party servers. | Runs fully offline in Microsoft Excel on your local drive or private OneDrive, preserving permanent local access to your historical WBR/MBR archive. |
+| **Actionable Diagnostics vs. Raw Data** | Raw exports show static totals; heavy BI tools often require custom configuration to rank variance drivers alongside SQP CTR/CVR gaps. | Surfaces Parent/Child $\Delta\$$ variance rankings and SQP Brand vs. Market diagnostic cues directly inside `Dash_Executive`—while leaving final pricing, inventory, and PPC decisions under your control. |
 
 ---
 
-## Active Maintenance, Real Support & Continuous Updates
+## Who Uses It & Supported Scenarios
 
-We actively maintain this workbook as a flagship product in the Theseus Workshop lineup. As Amazon updates report exports and sellers share real-world catalog edge cases, we fix bugs, refine validation checks, and publish improvements so you can trust it week after week.
+### Intended Users
 
-- **Questions & workflow fit:** [Ask about Seller Central / SQP imports, Sellerboard reconciliation, ASIN roll-ups, or WBR interpretation](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas & feature requests:** [Suggest missing Amazon reporting workflows, metrics, or decision views](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or export format change:** [Open the Amazon WBR & SQP issue form](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template/issues/new?template=bug-report.yml)
-- **Changelog & product updates:** [Follow ongoing maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Solo & Growing Amazon FBA Sellers:** Run a structured weekly business review across Seller Central, Sellerboard, and SQP without hiring a dedicated BI analyst.
+- **Small Brand Owners & Marketplace Operators:** Replace repetitive manual CSV cleanup with one repeatable WBR/MBR workbook that ties keyword funnels to bottom-line profit.
+- **Freelance Amazon PPC Specialists & Boutique Agencies:** Run consistent, auditable weekly client diagnostics across accounts in a portable Excel format.
+- **Excel-First E-Commerce Finance & Ops Teams:** Maintain transparent, offline profit and variance archives with inspectable formula logic.
 
-*Privacy reminder: When asking an import or formula question, share only the report type, marketplace, and period using a small anonymized sample—never share Seller Central credentials, buyer PII, or unredacted financial exports.*
+### Supported Scenarios
+
+- **Weekly Business Review (WBR) Routine:** Combine last week's Seller Central, Sellerboard, and SQP CSVs into one prioritized diagnostic review.
+- **Post-Prime Day & Q4 BFCM Margin Audits:** Compare promotional periods against baseline weeks to verify whether discounts increased net profit or diluted margin and elevated TACoS.
+- **Catalog Pareto Reviews:** Separate underperforming Child SKUs leaking ad spend and storage fees from high-margin winners ready for scale.
+- **Keyword Defense Early Warnings:** Detect competitors capturing Purchase Share or eroding your Brand CVR on core search queries before organic rankings drop.
+
+### Scope Boundaries & Limitations
+
+This workbook is built for **periodic (Weekly / Monthly) offline Amazon business review diagnostics** using standard Seller Central, Sellerboard, and SQP CSV exports. Out of the box, it is **not** intended for:
+
+- Live, real-time **Amazon SP-API streaming pipelines** into cloud data warehouses (Snowflake, BigQuery, etc.).
+- Automated PPC bid management, dayparting bots, or warehouse inventory/replenishment ERP execution.
+- Multi-user web SaaS collaboration with automated scheduled data refreshes (exports are pasted manually into the `Raw_` worksheets).
+- **Excel version requirement:** Uses modern Excel dynamic array, lambda, and array-shaping functions (`LET`, `XLOOKUP`, `FILTER`, `UNIQUE`, `SORT`, `SORTBY`, `MAP`, `LAMBDA`, `HSTACK`). **Microsoft 365 (Windows or Mac)** or **Excel 2024** (or Excel for the Web) is required for full compatibility; older perpetual Excel versions without `LAMBDA` / `MAP` / `HSTACK` support are not compatible.
 
 ---
 
-## Technical Details & Layered Workbook Architecture
+## Technical Details
 
 <details>
-<summary><strong>Click to inspect the full Raw -> Canonical -> Analysis Excel architecture, schema design, formula stack, and validation rules (for Excel practitioners & technical reviewers)</strong></summary>
+<summary><strong>Click to inspect the Raw -> Canonical -> Analysis workbook architecture, canonical schema, illustrative scenario, formula stack, and validation rules</strong></summary>
 
 ### Layered Analytical Architecture
 
-Unlike fragile ad-hoc spreadsheets where raw CSV data, calculations, and charts are tangled together, this workbook enforces a strict **Raw -> Canonical (Standardized) -> Analysis -> Dashboard** pipeline so your workflow stays repeatable as your catalog grows:
+The workbook enforces a four-layer **Raw -> Canonical Fact -> Analysis Engine -> Dashboard** pipeline driven by a centralized `Config_Param` sheet:
 
-```
+```text
                     Amazon Seller Central (Date + SKU)
-                                   │
+                                   |
                     Sellerboard P&L Export (Date + SKU)
-                                   │
+                                   |
                     Amazon SQP Export (Reporting Period + Search Query)
-                                   │
-                                   ▼
-────────────────────────────────────────────────────────
-                    1. Raw Data Layer
-         (Unmodified CSV imports — never edit headers)
-────────────────────────────────────────────────────────
+                                   |
+                                   v
+------------------------------------------------------------------------
+1. Raw Data Layer (Unmodified CSV imports — keep original headers)
+------------------------------------------------------------------------
         Raw_Seller_Central  |  Raw_Sellerboard  |  Raw_SQP
-                                   │
-                                   ▼
-────────────────────────────────────────────────────────
-              2. Canonical Fact Layer (Unified Schema)
-         (Field Mapping + Date Axis + Primary Key Alignment)
-────────────────────────────────────────────────────────
+                                   |
+                                   v
+------------------------------------------------------------------------
+2. Canonical Fact Layer (Field Mapping + Date Axis + Primary Key Alignment)
+------------------------------------------------------------------------
                     Fact_Sales  |  Fact_SQP
-                                   │
-                                   ▼
-────────────────────────────────────────────────────────
-                3. Business Analysis Engine
-       (Automated WoW / MoM / YoY + Variance Contribution)
-────────────────────────────────────────────────────────
+                                   |
+                                   v
+------------------------------------------------------------------------
+3. Business Analysis Engine (WoW / MoM / YoY + Variance Contribution)
+------------------------------------------------------------------------
         Anly_SKU_Performance  |  Anly_Keyword_Performance
-                                   │
-                                   ▼
-────────────────────────────────────────────────────────
-                 4. Decision Dashboard Layer
-────────────────────────────────────────────────────────
+                                   |
+                                   v
+------------------------------------------------------------------------
+4. Decision Dashboard Layer
+------------------------------------------------------------------------
                        Dash_Executive
-                                   ▲
-                                   │
+                                   ^
+                                   |
                              Config_Param
 ```
 
 ### Worksheet Responsibilities
 
-| Worksheet | Purpose | Layer |
+| Worksheet | Layer | Primary Responsibility |
 | :--- | :--- | :--- |
-| `Config_Param` | Analysis cadence, reporting periods, SKU-to-Parent ASIN mappings, FX & category configuration | Configuration |
-| `Raw_Seller_Central` | Unmodified Amazon Business Report CSV import (`Date + SKU` granularity) | Raw Input |
-| `Raw_Sellerboard` | Unmodified Sellerboard Profit Report CSV import (`Date + SKU` granularity) | Raw Input |
-| `Raw_SQP` | Unmodified Search Query Performance CSV import (`Reporting Period + Search Query` granularity) | Raw Input |
-| `Fact_Sales` | Unified relational sales, traffic, ad spend, fees, contribution margin, and net profit table | Canonical Data |
-| `Fact_SQP` | Standardized keyword funnel & market benchmark table | Canonical Data |
-| `Anly_SKU_Performance` | Parent ASIN & Child SKU WoW/MoM/YoY variance contribution engine | Business Engine |
-| `Anly_Keyword_Performance` | Keyword CTR/CVR benchmark & Purchase Share defense diagnostics | Business Engine |
-| `Dash_Executive` | Owner-ready KPI scorecard, top gainers/bleeders, and automated trend charts | Decision Output |
+| `Config_Param` | Configuration | Review cadence (`Weekly`/`Monthly`), current & comparison periods, Child SKU-to-Parent ASIN mapping, optional categories/marketplaces/FX |
+| `Raw_Seller_Central` | Raw Input | Unmodified Amazon Business Report CSV paste (`Date + SKU` granularity) |
+| `Raw_Sellerboard` | Raw Input | Unmodified Sellerboard P&L CSV paste (`Date + SKU` granularity) |
+| `Raw_SQP` | Raw Input | Unmodified Amazon Search Query Performance CSV paste (`Reporting Period + Search Query` granularity) |
+| `Fact_Sales` | Canonical Data | Unified sales, sessions, Buy Box %, ad spend, COGS, fees, refunds, contribution margin, and net profit table |
+| `Fact_SQP` | Canonical Data | Standardized keyword search volume, funnel share, and Brand vs. Market CTR/CVR benchmark table |
+| `Anly_SKU_Performance` | Business Engine | Parent ASIN and Child SKU WoW/MoM/YoY variance contribution ($\Delta\$$) ranking |
+| `Anly_Keyword_Performance` | Business Engine | Keyword CTR/CVR gap diagnostics and Purchase Share defense tracking |
+| `Dash_Executive` | Decision Output | Owner-ready KPI scorecard, top gainers/bleeders, and multi-period trend charts |
 
-### Core Diagnostic Formula Logic
+### Canonical Schema Alignment Across the 3 Source Exports
 
-**1. Revenue & Demand Decomposition**
+| Unified Engine Concept | Amazon Seller Central | Amazon SQP Export | Sellerboard P&L Export | Role in the Model |
+| :--- | :--- | :--- | :--- | :--- |
+| **Time Axis** | `Date` | `Reporting Period` | `Date` | Aligns all three exports onto one WoW / MoM / YoY calendar |
+| **Primary Key** | `Date + SKU` (`Parent ASIN`) | `Reporting Period + Search Query` | `Date + SKU` (`Parent ASIN`) | Enables automated multi-period matching per SKU or keyword |
+| **Revenue** | `Ordered Revenue` | — | `Sales` | Reconciles storefront ordered sales against P&L sales |
+| **Ad Investment** | `PPC Spend` *(if included)* | `Spend` | `Ad Spend` | Prevents double-counting and feeds ACoS and TACoS |
+| **True Economics** | — | — | `Profit`, `Contribution Margin`, `COGS`, `Fees`, `Refund` | Connects traffic and ad spend to bottom-line cash |
+| **Funnel Diagnostics** | `Sessions`, `Buy Box %` | `Search Volume`, `Brand/Market CTR & CVR`, `Purchase Share` | — | Separates category demand shifts from listing conversion leaks |
+
+### Browser Trial Architecture vs. Excel Workbook
+
+The GitHub Pages trial (`https://hyvoid.github.io/Amazon-Business-Review/`) implements a lightweight, browser-based interactive walkthrough of the diagnostic logic on a single-period snapshot. It does not replicate the nine-worksheet Excel structure, persistent `Config_Param` SKU-to-Parent ASIN tables, raw three-file CSV ingestion, multi-period WoW/MoM/YoY archive, or offline `.xlsx` file storage.
+
+### Illustrative Weekly Review Scenario (`2026-W27`)
+
+*The following scenario is an illustrative example (not actual seller results) demonstrating how an 18-SKU home & kitchen store interprets weekly outputs:*
+
+| Core Weekly KPI | Prior Week (`W26`) | Current Week (`W27`) | Change |
+| :--- | ---: | ---: | :--- |
+| **Revenue** | $\$16,200$ | $\$18,450$ | $+13.9\%$ |
+| **Net Profit** | $\$3,180$ | $\$3,820$ | $+20.1\%$ |
+| **PPC Spend** | $\$3,290$ | $\$3,120$ | $-5.2\%$ |
+| **ACoS** | $20.31\%$ | $16.91\%$ | Improved |
+
+**Diagnostic Breakdown Surfaced by the Workbook:**
+- **SKU Attribution (`Anly_SKU_Performance`):** One hero Parent ASIN drove $52\%$ of total profit growth ($+\$335$), while two underperforming Child SKUs leaked $-\$210$ in excess ad spend and storage fees.
+- **Early Keyword Warning (`Anly_Keyword_Performance`):** Despite higher storewide sales, two core search terms lost Purchase Share—Brand CTR held steady, while Brand CVR dipped after a competitor introduced a lower-priced bundle.
+- **Resulting Focus:** Keep catalog-wide PPC pacing steady, pause wasted spend on the two bleeding Child SKUs, and address listing/offer conversion on the two flagged keywords.
+
+### Core Diagnostic Formula Logic & Modern Excel Stack
+
+#### Diagnostic Calculation Patterns
 
 ```excel
-Revenue Change
-=Cur_Revenue - Pri_Revenue
-
-Contribution
-=SUMIFS(...)
-
-Search Volume Comparison
-=SUMIFS(...)
-
-Purchase Share Comparison
-=SUMIFS(...)
+Revenue Change = Cur_Revenue - Pri_Revenue
+Profit Change  = Cur_Profit - Pri_Profit
+Profit Bleeder Rank = RANK(ProfitChange, NegativeChanges, 1)
+CTR Gap = BrandCTR - MarketCTR
+Keyword Cue = IF(BrandCTR < MarketCTR, "Improve Image / Price", "Improve Listing Conversion")
 ```
 
-**2. SKU Variance Contribution Ranking**
-
-```excel
-Profit Change
-=Cur_Profit - Pri_Profit
-
-Ranking
-=RANK(ProfitChange, NegativeChanges, 1)
-```
-
-**3. SQP Listing vs. Market Diagnostic Gap**
-
-```excel
-CTR Gap
-=BrandCTR - MarketCTR
-
-Opportunity
-=IF(BrandCTR < MarketCTR, "Improve Image / Price", "Improve Listing Conversion")
-```
-
-### Modern Excel Formula Stack Reference
+#### Modern Excel Formula Stack by Layer
 
 | Layer | Core Functions Used | Purpose |
 | :--- | :--- | :--- |
-| **Configuration Layer** | `LET`, `EDATE`, `WEEKNUM`, `TEXT` | Parameter management, standardized weekly/monthly period alignment |
-| **Canonical Fact Layer** | `UNIQUE`, `FILTER`, `SORT`, `XLOOKUP`, `MAP`, `LAMBDA`, `SUMIFS` | Field mapping, deduplication, blank-row filtering, SKU roll-up, unified aggregation |
-| **Analysis Engine** | `MAP`, `HSTACK`, `SORTBY`, `INDEX`, `RANK` | Multi-period WoW/MoM/YoY variance tables & contribution ranking |
+| **Configuration Layer** | `LET`, `EDATE`, `WEEKNUM`, `TEXT` | Parameter management and standardized weekly/monthly period alignment |
+| **Canonical Fact Layer** | `UNIQUE`, `FILTER`, `SORT`, `XLOOKUP`, `MAP`, `LAMBDA`, `SUMIFS` | Field mapping, deduplication, blank-row filtering, Parent ASIN roll-up, and aggregation |
+| **Analysis Engine** | `MAP`, `HSTACK`, `SORTBY`, `INDEX`, `RANK` | Multi-period WoW/MoM/YoY variance tables and contribution ranking |
 | **Dashboard Layer** | `SORTBY`, `MAP`, `SUMIFS`, `INDEX` | Dynamic KPI scorecards and top gainers/bleeders extraction |
 
 ### Built-In Data Validation & Edge-Case Rules
@@ -405,78 +308,74 @@ Opportunity
 | :--- | :--- | :--- |
 | `Analysis_Type` | `Weekly` or `Monthly` only | Displays validation message |
 | `Current_Period` | Valid reporting period | Prevents stale dashboard refresh |
-| `SKU` | Cannot be blank | Automatically excluded from Fact table |
-| `Parent ASIN` | Must exist in mapping table | Flagged clearly as `"Unmapped"` |
-| `Date` / `Reporting Period` | Valid Excel date or period | Invalid rows safely excluded |
+| `SKU` | Cannot be blank | Automatically excluded from `Fact_Sales` |
+| `Parent ASIN` | Must exist in `Config_Param` mapping table | Flagged clearly as `"Unmapped"` |
+| `Date` / `Reporting Period` | Valid Excel date or reporting period | Invalid rows safely excluded |
 | `Sales Revenue` / `Net Profit` | Numeric (not text) | Safely returns `0` |
 | `Search Volume` | Integer $\ge 0$ | Displays validation warning |
-| `Purchase Share` | Between `0%` and `100%` | Displays validation warning |
-| `CTR` / `CVR` | Percentage | Displays validation warning |
+| `Purchase Share` | Between $0\%$ and $100\%$ | Displays validation warning |
+| `CTR` / `CVR` | Valid percentage | Displays validation warning |
 | Duplicate `Date + SKU` | Automatically aggregated | No manual deduplication required |
-| Blank Raw Rows | Ignored automatically | No formula breakage or `#REF!` errors |
+| Blank Raw Rows | Ignored automatically | Prevents formula breakage or `#REF!` errors |
+
+### Software Compatibility Note
+
+Because the workbook relies on modern Excel dynamic array, lambda, and array-shaping functions (`LET`, `XLOOKUP`, `FILTER`, `UNIQUE`, `SORT`, `SORTBY`, `MAP`, `LAMBDA`, `HSTACK`), **Microsoft 365 (Windows or Mac)** or **Excel 2024** (or Excel for the Web) is required for full automated functionality. Earlier perpetual Excel versions (including Excel 2021) do not natively support `LAMBDA`, `MAP`, or `HSTACK`.
 
 </details>
 
 ---
 
-## About Theseus Workshop: Expert Industry Logic, Ready-to-Use for Everyday Operators
+## Questions, Feedback & Ongoing Product Updates
 
-At [**Theseus Workshop**](https://www.theseusworkshop.com/), we build around one simple belief: **specialist-level commercial architecture shouldn't stay locked inside `$200/month` enterprise software or expensive consulting projects—every small business owner and hands-on operator deserves practical, ready-to-use Excel tools they can pick up and run today.**
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues (including Amazon CSV format changes), or follow product updates through the links below:
 
-Across **e-commerce, cash flow management, supply chain, lean production, construction costing, and multi-entity compliance**, we design focused workflow toolkits that turn complex, multi-factor business decisions into clean, repeatable spreadsheets—so you can spend a little, skip costly blind spots, and run your operation with real confidence.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or CSV export change:** [Open the Amazon WBR & SQP issue form](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template/issues/new?template=bug-report.yml) *(include your workbook version, Excel version, report type, affected worksheet, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-### Related E-Commerce & Cash Flow Toolkits (Most Popular Next Steps)
+*Privacy & data handling reminder: Share only the report type, marketplace, and period using a small anonymized or synthetic sample. Do not publish raw workbooks, Seller Central credentials, API keys, buyer PII, supplier COGS sheets, or unredacted financial exports in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use synthetic data whenever uncertain.*
 
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Which orders are actually profitable after all hidden costs?* Reconcile sales payouts, shipping, payment fees, and marketplace commissions across channels and currencies.
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *What is the true net margin on each SKU after actual freight, duties, FX, and retailer deductions?*
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight even when sales look strong?* Forecast upcoming liquidity before inventory purchases or ad bills create a cash crunch.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is each Shopify storefront genuinely profitable?* Reconcile multi-store sales exports, SKU COGS, allocated OPEX, and bank statements into a trustworthy monthly P&L.
+---
 
-<details>
-<summary><strong>Explore the full Theseus Workshop decision-toolkit catalog (Cash Flow, Supply Chain, Lean Production, Construction & Compliance)</strong></summary>
+## About Theseus Workshop
 
-#### More E-Commerce, Retail & Pricing
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Which operational commitments will create a cash crunch in the next 12 weeks?* Connect Shopify sales, ad spend, bank transactions, and inventory purchasing.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Which wholesale prices preserve margin once freight, duties, payment terms, and cost-to-serve are fully accounted for?*
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Has enough changed to justify a price adjustment?* Govern pricing moves with configurable guardrails that prevent unnecessary margin volatility.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *What should we charge for a custom label order at each quantity tier?* Model substrate costs, setup charges, and tier discounts against competitor benchmarks.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-#### Cash Flow, Finance & Business Planning
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *What will our financial statements look like under different scenarios?* Forecast integrated P&L, balance sheet, and cash flow statements.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Can we afford this week's hiring and vendor commitments without running short of cash?* Track burn pacing, MRR/ARR variance, and retention against budget.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — *Will our growth plan run out of cash before monetization catches up?* Forecast multi-year cash burn, runway, unit economics, and fundraising dilution.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Where is personal and business cash getting mixed?* Separate personal and business cash flows into independently tracked budget tracks.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Which cross-border trade flows stay profitable after FX effects?* Measure multi-currency trade profitability end to end.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each participant actually owed?* Track investment pool ownership continuously using NAV-based unit accounting.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *What is actually owed today after years of transfers and accrued interest?* Reconcile long-term fund transfers and interest accruals cleanly.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-#### Supply Chain, Logistics & Lean Production
-- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — *Which products are genuinely profitable after full factory costs?* Allocate labor, utilities, overhead, and material costs to every SKU.
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is the shop truly profitable after ingredients, labor, and operating costs?* Connect recipe costing, sales, inventory usage, and expenses in one system.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Which freight bookings are actually profitable after all fees and FX?* Reconcile revenue, COGS, bank fees, and container costs per booking.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Which containers and customers are profitable across customs and fleet operations?* Consolidate customs clearance and fleet execution data into one view.
+- **Get this tool:** [Amazon WBR, SQP & Profitability Analytics Excel Workbook](https://www.theseusworkshop.com/l/vfywnz?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=amazon-business-review-analytics)
+- **Browse all toolkits:** [Theseus Workshop](https://www.theseusworkshop.com/)
 
-#### Construction & Real Estate
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor projects actually make money after all job costs?* Connect lead estimates, job execution, and actual cost tracking.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will this build hit its target margin once site logistics, waste, and trade rate changes are included?* Cascade commercial markups cleanly across tender budgets and quotes.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *What maximum land price keeps this project bankable?* Screen land comparables, construction costs, and profit-on-cost thresholds.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Does this acquisition still create equity value after renovation and operating assumptions?*
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property worth across different valuation methods?* Model valuation, tax, and CapEx in one place.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *What financing structure is supportable under different borrower and collateral scenarios?*
+### Companion Tools
 
-#### Multi-Entity Cost Allocation, Governance & Service Operations
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared supplier costs allocated fairly across entities?* Distribute shared invoices across legal entities and assets transparently.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *How much of each facility's margin is real operational performance vs. corporate allocation?* Reconcile unit-level margins cleanly to company totals.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Which tour bookings actually generate net profit and positive cash flow?* Calculate per-booking job costs, gross margins, AR/AP settlement, and cash flow.
+If you are managing unit profitability, landed costs, and cash flow alongside your weekly Amazon business reviews, these adjacent tools cover related e-commerce decisions:
 
-</details>
-
-More practical decision-support tools are published regularly on GitHub and at [**Theseus Workshop**](https://www.theseusworkshop.com/).
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconciles sales payouts, shipping costs, payment fees, and marketplace commissions across channels and currencies to measure true order-level profitability.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles PO-estimated landed costs against actual freight, duty, FX, drayage, and retailer deductions to expose true SKU-level net margin.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts short- and medium-term cash liquidity under changing inventory purchasing, ad spend, and payout assumptions.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconciles multi-store Shopify sales exports, SKU-level COGS, allocated multi-currency OPEX, and bank statements into a monthly P&L.
+- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Governs pricing adjustments using configurable analytical guardrails to prevent unnecessary margin volatility.
 
 ---
 
 ## License
 
-Licensed under the **Apache License 2.0**.
+The files in this repository are licensed under the **Apache License 2.0**.
 
-This project is free to use, modify, and distribute under the terms of the Apache License 2.0. Contributions, improvements, and issue reports are welcome.
+You are free to use, modify, and distribute repository materials covered by this license in accordance with the terms of the Apache License 2.0. Please retain the original license and attribution notices in any redistribution or derivative work. If packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your weekly business reviews clearer, smoother, and more rewarding.
